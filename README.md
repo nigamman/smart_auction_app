@@ -127,8 +127,14 @@ Winner Announced
 ### Clone Repository
 
 ```bash
-git clone <repository-url>
+git clone <https://github.com/nigamman/smart_auction_app>
 ```
+
+### APK
+
+A release APK is included for quick testing:
+
+`[https://drive.google.com/file/d/1amtkTv0mFPppW387-Sgeamo23gk93kWD/view?usp=drive_link]`
 
 ### Install Dependencies
 
